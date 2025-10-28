@@ -9,6 +9,7 @@ import About from './Components/About/About.jsx'
 import Setting from './Components/Setting/Setting.jsx'
 import Mobail from './Components/Setting/Mobail/Mobail.jsx'
 import Laptop from './Components/Laptop/Laptop.jsx'
+import Users from './Components/Users/Users.jsx'
 
 const router = createBrowserRouter([
   {
@@ -19,7 +20,11 @@ const router = createBrowserRouter([
       {path:'about',Component: About},
       {path:'setting',Component: Setting},
       {path:'mobail',Component: Mobail },
-      {path:'laptop',Component: Laptop}
+      {path:'laptop',Component: Laptop},
+      {path:'users',
+        loader:()=> fetch('https://jsonplaceholder.typicode.com/users'),
+        Component:Users
+      }
     ]
   }
 ]);

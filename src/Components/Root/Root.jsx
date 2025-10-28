@@ -13,6 +13,7 @@ const Root = () => {
             <NavLink className='mr-5 btn' to={'mobail'}>Mobail</NavLink>
             <NavLink className='mr-5 btn' to={'setting'}>Setting</NavLink>
             <NavLink className='mr-5 btn' to={'laptop'}>Laptop</NavLink>
+            <NavLink className='mr-5 btn' to={'users'}>Users</NavLink>
 
             <div className='flex gap-5'>
                 <Aside></Aside>
